@@ -93,8 +93,11 @@ Contestadora
 Seleccione la opcion --> 3
 
 Mensaje 1: Hola, muy Buenas Tardes.
+
 Mensaje 2: Que tal, hablaba solamente para saludarte. Besos.
+
 Mensaje 3: Saludos, te hablo luego.
+
 Mensaje 4: Que tal.
 
 4 mensaje(s) escuchados
