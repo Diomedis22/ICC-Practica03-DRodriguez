@@ -39,7 +39,9 @@ Contestadora
 2. Revisar mensaje reciente
 3. Revisar mensajes
 4. Salir
+
 Seleccione la opcion --> 3
+
 No hay Mensajes
 
 Contestadora
@@ -47,7 +49,9 @@ Contestadora
 2. Revisar mensaje reciente
 3. Revisar mensajes
 4. Salir
+
 Seleccione la opcion --> 1
+
 Introduce Mensaje --> Hola, muy Buenas Tardes.
 
 Contestadora
@@ -55,7 +59,9 @@ Contestadora
 2. Revisar mensaje reciente
 3. Revisar mensajes
 4. Salir
+
 Seleccione la opcion --> 1
+
 Introduce Mensaje --> Que tal, hablaba solamente para saludarte. Besos.
 
 Contestadora
@@ -63,7 +69,9 @@ Contestadora
 2. Revisar mensaje reciente
 3. Revisar mensajes
 4. Salir
+
 Seleccione la opcion --> 1
+
 Introduce Mensaje --> Saludos, te hablo luego.
 
 Contestadora
@@ -71,7 +79,9 @@ Contestadora
 2. Revisar mensaje reciente
 3. Revisar mensajes
 4. Salir
+
 Seleccione la opcion --> 1
+
 Introduce Mensaje --> Que tal.
 
 Contestadora
@@ -79,11 +89,14 @@ Contestadora
 2. Revisar mensaje reciente
 3. Revisar mensajes
 4. Salir
+
 Seleccione la opcion --> 3
+
 Mensaje 1: Hola, muy Buenas Tardes.
 Mensaje 2: Que tal, hablaba solamente para saludarte. Besos.
 Mensaje 3: Saludos, te hablo luego.
 Mensaje 4: Que tal.
+
 4 mensaje(s) escuchados
 
 Contestadora
@@ -92,6 +105,7 @@ Contestadora
 3. Revisar mensajes
 4. Salir
 Seleccione la opcion --> 3
+
 No hay Mensajes
 
 Contestadora
